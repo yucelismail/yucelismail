@@ -1,64 +1,30 @@
-# Ismail Yucel
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/uart-dark.svg"><img src="assets/uart-light.svg" alt="Logic analyzer trace of a serial line sending the name Ismail" width="100%"></picture>
 
-Electrical and Electronics Engineering student focused on deep learning, remote sensing, and change detection.
+# İsmail Yücel
 
-I work on lightweight deep learning models for high-resolution satellite imagery, with a particular interest in multi-task learning, semantic change detection, and disaster damage assessment.
+I'm an electrical and electronics engineer. I write systems software for Linux, and I'm moving into embedded Linux and firmware.
 
-## Research Focus
+## Devices
 
-- Remote sensing image analysis
-- Binary change detection
-- Semantic change detection
-- Building and disaster damage assessment
-- Multi-task learning
-- Efficient transformer-based vision models
+**Mi Band 7 reader** · Rust, Bluetooth LE  
+Reads heart rate, steps and sleep from a Mi Band 7 straight from Linux, without the vendor app. It opens a raw L2CAP socket, speaks GATT through a small client I wrote for it, and runs the band's encrypted login.
 
-## Current Work
+## Linux
 
-### PMT-CD: Progressive Multi-Task Change Detection
+**[Muelle](https://github.com/crafter-station/Muelle/tree/linux-port)** · Rust, Wayland  
+A dock for Windows that I'm porting to Linux, starting with KDE Plasma 6. I measure its memory use and frame times as I go. It is still in development. The day-to-day work is in [my fork](https://github.com/yucelismail/Muelle-Linux).
 
-I am currently developing **PMT-CD**, a progressive multi-task framework for high-resolution remote sensing imagery.
+**[NotDefteri](https://github.com/olcayalkan/NotDefteri)** · Swift, GTK 4  
+A note-taking app. I fix crashes, lost data and freezes in the Linux version. [See my merged pull requests](https://github.com/olcayalkan/NotDefteri/pulls?q=is%3Apr+author%3Ayucelismail+is%3Amerged).
 
-The project studies how a compact deep learning model can progressively adapt across related remote sensing tasks:
+## Electrical background
 
-- **Binary change detection** on LEVIR-CD, S2Looking, and SYSU-CD
-- **Semantic change detection** on SECOND
-- **Disaster damage assessment** on xBD / xView2
-- Multi-stage transfer learning and task adaptation
-- Lightweight transformer-based feature extraction
+I worked as an intern in high-voltage substations at TEİAŞ, Türkiye's transmission operator, and in a workshop that builds low-voltage control panels. I have used Siemens S7-1200 PLCs, TIA Portal, EPLAN and AutoCAD.
 
-Organization: [YU-DeepLearning](https://github.com/YU-DeepLearning)
+## Also
 
-## Selected Project
-
-### SAYZEK-Tez
-
-Research repository for PMT-CD and thesis experiments on progressive multi-task change detection.
-
-Main topics:
-
-- Siamese encoder-decoder architectures
-- Global TP/FP/FN metric evaluation
-- Threshold optimization
-- Official SECOND Mean IoU and SeK evaluation
-- xBD / xView2 damage assessment metrics
-- Kaggle-based training and experiment tracking
-
-Repository: [YU-DeepLearning/SAYZEK-Tez](https://github.com/YU-DeepLearning/SAYZEK-Tez)
-
-## Technical Stack
-
-**Languages and tools:** Python, MATLAB, C, LaTeX, Git  
-**Machine learning:** PyTorch, deep learning, computer vision, remote sensing  
-**Experiment platforms:** Kaggle, Weights & Biases  
-**Research workflows:** dataset analysis, model training, metric validation, thesis writing
-
-## Interests
-
-I am interested in practical deep learning systems that can support remote sensing analysis, disaster response, and environmental monitoring. My current work focuses on making change detection models more reliable across datasets, tasks, and evaluation protocols.
+**PMT-CD**, a compact PyTorch model design that finds changes in satellite images, and [Yuva](https://github.com/yucelismail/yuva), a task board for AI coding sessions in different terminals.
 
 ## Contact
 
-- Email: [ismailycel.0@gmail.com](mailto:ismailycel.0@gmail.com)
-- GitHub: [@yucelismail](https://github.com/yucelismail)
-- Organization: [YU-DeepLearning](https://github.com/YU-DeepLearning)
+[ismailycel.0@gmail.com](mailto:ismailycel.0@gmail.com)
