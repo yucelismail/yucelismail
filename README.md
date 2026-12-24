@@ -1,30 +1,29 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/uart-dark.svg"><img src="assets/uart-light.svg" alt="Logic analyzer trace of a serial line sending the name Ismail" width="100%"></picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signal-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/signal-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
+  <img src="assets/signal-light.svg" alt="Serial line trace that spells Ismail" width="100%">
+</picture>
 
 # İsmail Yücel
 
-I'm an electrical and electronics engineer. I write systems software for Linux, and I'm moving into embedded Linux and firmware.
+I'm an electrical and electronics engineer. I write Linux software, mostly in Rust, and I'm moving into embedded Linux and firmware.
 
-## Devices
+## Projects
 
 **Mi Band 7 reader** · Rust, Bluetooth LE  
-Reads heart rate, steps and sleep from a Mi Band 7 straight from Linux, without the vendor app. It opens a raw L2CAP socket, speaks GATT through a small client I wrote for it, and runs the band's encrypted login.
-
-## Linux
+Reads heart rate, steps and sleep from the band over a Linux kernel L2CAP socket, without the vendor app. It has its own small GATT client and handles the band's encrypted login: a B-163 key exchange, then AES. The code is not public.
 
 **[Muelle](https://github.com/crafter-station/Muelle/tree/linux-port)** · Rust, Wayland  
-A dock for Windows that I'm porting to Linux, starting with KDE Plasma 6. I measure its memory use and frame times as I go. It is still in development. The day-to-day work is in [my fork](https://github.com/yucelismail/Muelle-Linux).
+I'm porting this Windows dock to Linux, starting with KDE Plasma 6, and measuring its memory use and frame times along the way. The work happens in [my fork](https://github.com/yucelismail/Muelle-Linux).
 
 **[NotDefteri](https://github.com/olcayalkan/NotDefteri)** · Swift, GTK 4  
-A note-taking app. I fix crashes, lost data and freezes in the Linux version. [See my merged pull requests](https://github.com/olcayalkan/NotDefteri/pulls?q=is%3Apr+author%3Ayucelismail+is%3Amerged).
+I fixed crashes, freezes and data-loss bugs in the Linux version of this note-taking app. [See my merged pull requests](https://github.com/olcayalkan/NotDefteri/pulls?q=is%3Apr+author%3Ayucelismail+is%3Amerged).
+
+Other work: **PMT-CD**, a compact PyTorch model that finds changes in satellite images, and [Yuva](https://github.com/yucelismail/yuva), a task board for AI coding sessions.
 
 ## Electrical background
 
-I worked as an intern in high-voltage substations at TEİAŞ, Türkiye's transmission operator, and in a workshop that builds low-voltage control panels. I have used Siemens S7-1200 PLCs, TIA Portal, EPLAN and AutoCAD.
+I interned in high-voltage substations at TEİAŞ, Türkiye's transmission operator, and in a workshop that builds low-voltage control panels. I have worked with Siemens S7-1200 PLCs, TIA Portal, EPLAN and AutoCAD.
 
-## Also
-
-**PMT-CD**, a compact PyTorch model design that finds changes in satellite images, and [Yuva](https://github.com/yucelismail/yuva), a task board for AI coding sessions in different terminals.
-
-## Contact
-
-[ismailycel.0@gmail.com](mailto:ismailycel.0@gmail.com)
+Contact: [ismailycel.0@gmail.com](mailto:ismailycel.0@gmail.com)
